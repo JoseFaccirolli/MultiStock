@@ -1,0 +1,15 @@
+# Dependências
+node_modules/
+
+# Variáveis de ambiente
+.env*
+!.env.example
+
+# Build
+dist/
+build/
+
+# Configurações locais
+.vscode/
+!.vscode/extensions.json
+.idea/
